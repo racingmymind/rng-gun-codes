@@ -335,5 +335,12 @@
     "ClassRerolls": 25,
     "Souls": 100,
     "AugmentRerolls": 100
+  },
+  "5KLIKES": {
+    "AugmentRerolls": 50,
+    "Souls": 50,
+    "Rewards": [
+      "CompanionRoll:10"
+    ]
   }
 }
