@@ -302,7 +302,9 @@
         "Minutes": 30,
         "Count": 1
       }
-    ]
+    ],
+    "ExpiresAt": 1795970854,
+    "Expires": "2026-11-28"
   },
   "50KMEMBERS": {
     "AugmentRerolls": 100,
