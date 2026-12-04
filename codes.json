@@ -344,5 +344,18 @@
     "Rewards": [
       "CompanionRoll:10"
     ]
+  },
+  "UPDATE7": {
+    "CreditsCelestial": 3,
+    "ClassRerolls": 50,
+    "AugmentRerolls": 100,
+    "Boosters": [
+      {
+        "Kind": "Luck",
+        "Tier": 3,
+        "Minutes": 60,
+        "Count": 1
+      }
+    ]
   }
 }
