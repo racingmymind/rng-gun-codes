@@ -357,5 +357,14 @@
         "Count": 1
       }
     ]
+  },
+  "1MVISITS": {
+    "Cash": 1000000,
+    "Souls": 100,
+    "Rewards": [
+      "CompanionRoll:10"
+    ],
+    "Expires": "2027-01-08",
+    "ExpiresAt": 1799370678
   }
 }
