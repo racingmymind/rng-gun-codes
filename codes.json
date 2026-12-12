@@ -336,7 +336,9 @@
   "UPDATE6": {
     "ClassRerolls": 25,
     "Souls": 100,
-    "AugmentRerolls": 100
+    "AugmentRerolls": 100,
+    "ExpiresAt": 1797049480,
+    "Expires": "2026-12-11"
   },
   "5KLIKES": {
     "AugmentRerolls": 50,
@@ -356,7 +358,9 @@
         "Minutes": 60,
         "Count": 1
       }
-    ]
+    ],
+    "ExpiresAt": 1797049480,
+    "Expires": "2026-12-11"
   },
   "1MVISITS": {
     "Cash": 1000000,
